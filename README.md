@@ -2,6 +2,13 @@
 
 Dashboard interactivo hecho con Streamlit que muestra los sismos ocurridos en el mundo en las últimas 24 horas.
 
+## Documentación de la API
+
+- Feeds GeoJSON (el que usa el dashboard): https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php
+- Descripción de los campos de los datos: https://earthquake.usgs.gov/data/comcat/event-fields.php
+- API de consultas personalizadas (otras fechas o regiones): https://earthquake.usgs.gov/fdsnws/event/1/docs.html
+- Recursos para desarrolladores: https://earthquake.usgs.gov/data/software/
+
 ## API utilizada
 
 - **Nombre:** USGS Earthquake Hazards Program (feed de sismos de las últimas 24 horas)
